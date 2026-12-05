@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-farmers-market-harvest-stall",
+      "kind": "compile",
+      "source": "source/farmers-market-harvest-stall.vibe",
+      "out": "dist/farmers-market-harvest-stall.hmc"
+    }
+  ]
+}
